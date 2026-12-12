@@ -34,12 +34,11 @@ The sticker PNG is a real RGBA file with an Alpha channel, not a flattened image
 ## Files
 
 - `SKILL.md` — workflow and output requirements
-- `agents/openai.yaml` — Codex UI metadata
 - `references/style-guide.md` — shared visual language for both images
 
 ## Installation
 
-Copy this repository folder into your Codex skills directory, then invoke it as `$travel-memory-card-duo`.
+Copy this repository folder into your agent's skills directory (e.g. `.agents/skills/` or `~/.claude/skills/`), then invoke `travel-memory-card-duo`.
 
 ## 案例
 
